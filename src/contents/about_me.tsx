@@ -13,13 +13,7 @@ const AboutMeContents = () => {
         expanding my experience with dynamic web design and user interfaces.
         This experience eventually led me to embrace full-stack development,
         where I now build comprehensive applications using Laravel, integrating
-        both front-end and back-end technologies. Currently, I am a developer
-        for{" "}
-        <InlineLink
-          link="https://www.mobius-digital.com/"
-          text="Mobius Digital Systems"
-        ></InlineLink>
-        , a Malaysian software development company.
+        both front-end and back-end technologies.
       </p>
       <p className="content_fade">
         Even though I have been a mobile apps and web developer for the past

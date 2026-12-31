@@ -43,7 +43,7 @@ const AboutMeSection = forwardRef<HTMLDivElement, Props>((props, ref) => {
       <div className="space-y-4 mb-4 sm:mb-8">
         <AboutMeContents></AboutMeContents>
       </div>
-      <ResumeLink></ResumeLink>
+      {/* <ResumeLink></ResumeLink> */}
     </InView>
   );
 });
