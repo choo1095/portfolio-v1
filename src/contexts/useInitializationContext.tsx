@@ -38,7 +38,7 @@ interface InitializationProviderProps {
 
 export function InitializationProvider({
   children,
-}: InitializationProviderProps): JSX.Element {
+}: InitializationProviderProps): React.JSX.Element {
   const [initialized, setInitialized] = useState<boolean>(false);
   const [oneSecondAfterInitialized, setOneSecondAfterInitialized] =
     useState<boolean>(false);
