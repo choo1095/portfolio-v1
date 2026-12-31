@@ -21,7 +21,7 @@ interface NavProviderProps {
   children: ReactNode;
 }
 
-export function NavProvider({ children }: NavProviderProps): JSX.Element {
+export function NavProvider({ children }: NavProviderProps): React.JSX.Element {
   const [currentSection, setCurrentSection] = useState<string>("about");
 
   const value = {

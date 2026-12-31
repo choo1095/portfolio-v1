@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import { ISourceOptions } from "@tsparticles/engine";
-import particlesOptions from "@/../../public/particles/particles_options.json";
+import particlesOptions from "../../public/particles/particles_options.json";
 import { useInitializationContext } from "@/contexts/useInitializationContext";
 import clsx from "clsx";
 
